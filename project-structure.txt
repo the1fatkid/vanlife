@@ -1,0 +1,93 @@
+==========================================================================
+                           **React Style**
+==========================================================================
+src/
+│
+├── assets/                # images, fonts, icons, etc.
+│
+├── components/            # reusable UI components
+│   ├── Header.jsx
+│   └── Footer.jsx
+│
+├── layouts/               # layout wrappers with <Outlet />
+│   ├── RootLayout.jsx
+│   ├── HostLayout.jsx
+│   └── HostVanDetailLayout.jsx
+│
+├── lib/                   # API calls, helper functions, utilities
+│   └── api.js
+│
+├── pages/                 # all route-linked views
+│   ├── Home.jsx
+│   ├── About.jsx
+│   ├── NotFound.jsx
+│   │
+│   ├── vans/
+│   │   ├── Vans.jsx
+│   │   ├── VanDetail.jsx
+│   │
+│   ├── host/
+│       ├── Dashboard.jsx
+│       ├── Income.jsx
+│       ├── Reviews.jsx
+│       ├── vans/
+│           ├── HostVans.jsx
+│           ├── HostVanInfo.jsx
+│           ├── HostVanPricing.jsx
+│           └── HostVanPhotos.jsx
+│
+│
+├── App.jsx                # Router setup (or in main.jsx)
+├── main.jsx
+└── index.css
+
+
+==========================================================================
+                           **Next.js Style**
+==========================================================================
+
+src/
+│
+├── assets/                # images, fonts, icons, etc.
+│
+├── components/                       # Reusable UI components
+│   ├── Header.jsx
+│   └── Footer.jsx
+│  
+├── lib/                              # Helper functions, APIs, utils
+│   ├── api.js
+│   └── helpers.js (if required)
+│
+├── app (or pages)/                              # 🚀 Core of Next.js routing
+│   ├── layout.js (Layout.jsx)                   # Root layout (wraps all pages)
+│   │      
+│   ├── page.js (Home.jsx)                       # Homepage (/)
+│   │      
+│   ├── about/
+│   │   └── page.js (About.jsx)                  # /about
+│   │      
+│   ├── vans/
+│   │   ├── page.js (Vans.jsx)                   # /vans
+│   │   └── [id]/                                # Dynamic route for van details
+│   │       └──  page.js (VanDetail.jsx)         # /vans/:id
+│   │           
+│   ├── host/
+│   │   ├── layout.js (HostLayout.jsx)           # Host layout with <Outlet>-like behavior
+│   │   ├── page.js (Dashboard.jsx)              # /host 
+│   │   ├── income/
+│   │   │   └── page.js (Income.jsx)             # /host/income
+│   │   ├── reviews/
+│   │   │   └── page.js (Reviews.jsx)            # /host/reviews
+│   │   └── vans/
+│   │       ├── page.js (HostVans.jsx)           # /host/vans
+│   │       └── [id]/
+│   │           ├── layout.js (HostVanDetailLayout.jsx)        # Layout for individual host van
+│   │           ├── page.js (HostVanInfo.jsx)                  # /host/vans/:id
+│   │           ├── pricing/
+│   │           │   └── page.js (HostVanPricing.jsx)           # /host/vans/:id/pricing
+│   │           └── photos/
+│   │               └── page.js (HostVanPhotos.jsx)            # /host/vans/:id/photos
+│   │
+│   └── not-found.js                             # Custom 404 page
+│
+└── 

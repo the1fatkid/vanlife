@@ -1,0 +1,939 @@
+:root{
+    /* Colors */
+    --black: #000000;
+    --medium-black:#161616;
+    --light-black: #252525;
+
+    --medium-grey: #4D4D4D;
+    --light-grey: #AAAAAA;
+
+    --orange: #FF8C38;
+    --medium-orange: #FFCC8D;
+    --medium-light-orange: #FFEAD0;
+    --light-orange:#FFF7ED;
+
+    
+    --white: #FFFFFF;
+
+    --burnt-orange:#E17654;
+    --rustic-green: #115E59;
+
+    /* Spacing */
+    /* --xxs: 8px;
+    --xs: 12px;
+    --sm: 16px;
+    --md: 20px;
+    --lg: 24px;
+    --xl: 30px;
+    --xxl: 36px; */
+      /* Spacing Variables */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 32px;
+    --spacing-xl: 64px;
+}
+
+*{
+    box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+/* -------------- General Styles -------------- */
+
+a{
+    color: var(--medium-grey);
+    text-decoration: none;
+}
+a:hover, a.is-active{
+    font-weight: bold;
+    text-decoration: underline;
+    color: var(--medium-black);
+}
+.container{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+}
+
+@media (min-width: 576px) {
+    .container{
+        padding: 0 var(--spacing-lg);
+    }
+}
+
+@media (min-width: 768px) { 
+    .container{
+        padding: 0 var(--spacing-xl);
+    }
+}
+
+
+
+/* -------------- Header Styles -------------- */
+
+header{
+    background-color: var(--light-orange);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+header > .container{
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo{
+    width: 130px;
+}
+header > .container > nav{
+    display: flex;
+    gap: var(--spacing-sm);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+@media (min-width: 576px) {
+    header .logo{
+        width: 145px;
+    }
+    header > .container > nav{
+        gap: var(--spacing-md);
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { }
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+   
+}
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- Footer Styles -------------- */
+
+footer{
+    height: 75px;
+    background-color: var(--light-black);
+    color: var(--light-grey);
+    font-weight: 500;
+    font-size: 14px;
+    display: flex;
+    justify-content:center;
+    align-items: center; 
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+
+
+/* -------------- Home Page Styles -------------- */
+
+.home-page{
+    background: 
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), /* tint overlay */
+    url("./assets/campervans-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: 100px;
+    background-position: center bottom;
+}
+.home-page > .container{
+    min-height: calc(100vh - 155px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--white);
+}
+.home-page > .container > h2{
+    font-weight: 800;
+    font-size: 36px;  
+    margin: 0;
+}
+.home-page > .container > p{
+    font-size: 500;
+    font-size: 16px;
+    margin: 22px 0 52px 0;
+}
+.find-your-van{
+    color:var(--white);
+    background-color: var(--orange);
+    border-radius: 5px;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+}
+.find-your-van:hover{
+    text-decoration: none;
+    color: var(--white);
+}
+
+@media (min-width: 576px) {
+    .find-your-van{
+        width: 512px;
+        align-self: center;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) { }
+
+@media (min-width: 992px) { 
+    .home-page > .container{
+        align-items: center;
+    }
+    .home-page > .container > h2{
+        font-size: 56px;
+        text-align: center;
+    }
+    .home-page > .container > p{
+        font-size: 20px;
+        text-align: center;
+    }
+}
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- About Page Styles -------------- */
+
+.about-page{
+    background-color: var(--light-orange);
+    margin-top: 100px;
+    margin-bottom: 75px;
+}
+.about-img{
+    height: 233px;
+    background-image: url("./assets/campervans-bg.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 60%;
+}
+/* .about-img > img{
+    height: 100%;
+    width: 100%;
+} */
+.about-content{
+    padding-top: var(--spacing-md);
+    padding-bottom: calc(var(--spacing-md) * 2);
+    display: flex;
+    flex-direction: column;
+}
+.about-content > h2{
+    font-weight: 700;
+    font-size: 32px;
+    color: var(--medium-black);
+}
+.about-content > p{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 22px;
+    max-width: 800px;
+}
+.explore-vans{
+    background-color: var(--medium-orange);
+    padding: var(--spacing-md);
+    border-radius: 5px;
+    margin-top: var(--spacing-lg);
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 512px;
+}
+.explore-vans > p{
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 30px;
+    color: var(--medium-black);
+    margin: 0;
+}
+.explore-vans > .explore-vans-btn{
+    align-self: flex-start;
+    color: var(--white);
+    font-weight: 700;
+    font-size: 16px;
+    background-color: var(--medium-black);
+    padding: 1em;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+@media (min-width: 576px) {
+    .about-img{
+        height: 300px;
+    }
+    .about-content{
+        align-items: center;
+    }
+    .explore-vans{
+        align-items: center;
+    }
+    .explore-vans > .explore-vans-btn{
+        align-self: center;
+    }    
+}
+
+@media (min-width: 768px) {
+    .explore-vans{
+        padding: var(--spacing-lg);
+    }
+    
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- Vans Page Styles -------------- */
+
+.van-list-container{
+    margin-top: calc(100px + 55px);
+    margin-bottom: calc(75px + 80px);
+}
+.van-list-container > h1{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+
+/* Filter Button Styles */
+.van-list-filter-buttons{
+    margin: 22px 0 56px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.van-type{
+    display: inline-block;
+    font-size: 16px;
+    font-weight: 500;
+    color: var(--medium-grey);
+    background-color: var(--medium-light-orange);
+    border: none;
+    border-radius: 5px;
+    padding: 0.5em 1.5em;
+    display: inline-block;
+    font-style: normal;
+    margin-top: -10px;
+    text-decoration: none;
+}
+.van-type:hover{
+    color: var(--medium-light-orange);
+}
+.selected{
+    color: var(--medium-light-orange);
+}
+.selected.simple, .simple:hover{
+    background-color: var(--burnt-orange);
+}
+.selected.luxury, .luxury:hover{
+    background-color: var(--medium-black);
+}
+.selected.rugged, .rugged:hover{
+    background-color: var(--rustic-green);
+}
+.clear-filters{
+    background-color: var(--white);
+    text-decoration: underline;
+}
+.clear-filters:hover{
+    color: var(--black);
+}
+
+/* Flexbox styles */
+.van-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;   
+    justify-content: space-between;
+}
+.van-tile{
+    flex-basis: 230px;
+    flex-grow: 1;
+}
+
+/* Grid Styles */
+/* .van-list{
+    display: grid;
+}
+.van-tile{
+   
+} */
+ 
+.van-tile > a{
+    text-decoration: none;
+    color: var(--medium-black)
+}
+.van-img{
+    width: 100%;
+    min-width: 230px;
+    border-radius: 5px;
+}
+.van-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline; 
+}
+.van-info > p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 0.8;
+    margin: 10px 0;
+}
+.van-info > p > span{
+    font-weight: 500;
+    font-size: 14px;
+}
+
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- Van Detail Page Styles -------------- */
+
+.van-detail-container{
+    margin-top: 100px; /* For Header */
+    margin-bottom: 75px; /* For Footer */
+}
+.van-detail-container > .back-button{
+    display: inline-block;
+    margin: 40px 0;
+}
+.van-detail{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    color: var(--medium-black);
+}
+.left-col{
+    width: 100%; 
+}
+.left-col > img{
+    border-radius: 5px;
+    width: 100%;
+}
+.right-col{
+    width: 100%;
+}
+.right-col > h2{
+    font-weight: 700px;
+    font-size: 32px;
+    margin: 20px 0 10px;
+}
+.van-price{
+    font-weight: 700;
+    font-size: 24px;
+    margin: 0;
+}
+.van-price > span{
+    font-weight: 400;
+    font-size: 18px;
+}
+.van-desc{
+    font-weight: 500;
+}
+.right-col .link-button{
+    color: var(--white);
+    background-color: var(--orange);
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 0.75em 1em;
+    font-weight: 700;
+    font-size: 18px;
+    margin: 22px 0 85px;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .van-detail{
+        padding: 0 var(--spacing-lg);
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .van-detail{
+        flex-direction: row;
+        padding: 0;
+        /* OPTIONAL - purely a design choice */
+        /* min-height: calc(100vh - 100px - 75px - 100px); 100vh - Header - Footer - BackButton */
+    }
+    .left-col{
+        width: 50%;
+    }
+    .right-col{
+        width: 50%;
+    }
+    .right-col .link-button{
+        margin-bottom: 0;
+    }
+}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- Host Layout Page Styles -------------- */
+
+.host-layout{
+    margin-top: 100px;
+    background-color: var(--light-orange);
+}
+.host-nav{
+    margin-bottom: 45px;
+    padding-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+
+/* -------------- Host Dashboard Page Styles -------------- */
+
+/* Host Dashboard Earnings */
+.host-dashboard-earnings{
+    background-color: #ffead0;
+}
+.host-dashboard-earnings > .container{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 37px;
+    padding-bottom: 37px;
+}
+.host-dashboard-earnings .info > h1 {
+    font-size: 36px;
+    color: #161616;
+    margin: 0;
+}
+.host-dashboard-earnings .info > p {
+    color: #4d4d4d;
+}
+.host-dashboard-earnings .info > p > span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.host-dashboard-earnings .info > h2 {
+    margin: 0;
+    font-size: 38px;
+    color: #161616;
+    font-weight: 900;
+}
+
+/* Host Dashboard Reviews */
+.host-dashboard-reviews{
+    background-color: #ffddb2;
+}
+.host-dashboard-reviews > .container {
+    /* padding: 25px 26px; */
+    display: flex;
+    align-items: center;
+}
+.host-dashboard-reviews  h2 {
+    margin: 0;
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+.host-dashboard-reviews .star {
+    color: #ff8c38;
+    margin-left: 15px;
+    font-size: 25px;
+}
+.host-dashboard-reviews p {
+    margin-left: 5px;
+    font-size: 20px;
+    color: #4d4d4d;
+    margin-right: auto;
+}
+.host-dashboard-reviews p > span {
+    font-weight: bold;
+    color: #161616;
+}
+
+/* Host Dashboard vans */
+.host-dashboard-vans{
+    padding: 38px 0 calc(60px + 75px);
+}
+.host-dashboard-vans .top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.host-dashboard-vans .host-vans-list {
+    padding-inline: 0;
+}
+
+
+
+/* -------------- HostVans Page Styles -------------- */
+.host-vans{
+    min-height: calc(100vh - 100px - 75px - 100px)
+}
+.host-van-link-wrapper {
+    color: unset;
+    text-decoration: unset;
+}
+.host-vans-list {
+    padding-inline: 26px;
+    padding-top: 32px;
+    padding-bottom: 32px;
+}
+
+.host-vans-title {
+    padding-inline: 26px;
+}
+
+.host-van-single {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    margin-bottom: 15px;
+    padding: 18px 24px;
+    border-radius: 6px;
+}
+
+.host-van-single > img {
+    height: 70px;
+    border-radius: 5px;
+    margin-right: 17px;
+}
+
+.host-van-info {
+    margin-right: auto;
+}
+
+.host-van-info h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-block: 10px;
+}
+
+.host-van-info p {
+    margin-block: 10px;
+}
+
+
+
+/* -------------- HostVanDetail Page Styles -------------- */
+.host-van-detail-container{
+   min-height: calc(100vh - 100px - 75px - 98px);
+}
+.host-van-detail-layout-container {
+    background-color: var(--white);
+    padding: 24px;
+    margin: 30px 0;
+    border-radius: 6px;
+}
+.host-van-detail {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+}
+.host-van-detail > img {
+    width: 100%;
+    border-radius: 5px;
+}
+.host-van-detail-info-text > h3 {
+    margin-top: 16px;
+    margin-bottom: 5px;
+    font-size: 26px;
+    font-weight: 700;
+}
+.host-van-detail-info-text > h4 {
+    font-size: 20px;
+    margin-block: 0;
+}
+.host-van-detail-nav {
+    display: flex;
+    margin-block: 25px;
+    gap: 22px;
+}
+.host-van-detail-nav a {
+    text-decoration: none;
+    color: var(--medium-grey);
+    font-weight: 500;
+}
+.host-van-detail-nav a:hover, .host-van-detail-nav a.is-active {
+    color: var(--medium-black);
+    text-decoration: underline;
+    font-weight: 700;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {
+    .host-van-detail{
+        flex-direction: row;
+        align-items: center;
+    }
+    .host-van-detail > img{
+        height: 160px;
+        width: auto;
+    }
+    .host-van-detail-info-text > h3 {
+        margin-top: 24px;
+    }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {}
+
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+
+/* -------------- HostVanInfo Page Styles -------------- */
+.host-van-detail-info > h4 {
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 21px;
+}
+.host-van-detail-info > h4 > span {
+    font-weight: 500;
+}
+
+
+
+/* -------------- HostVanPricing Page Styles -------------- */
+.host-van-price {
+    font-size: 24px;
+    font-weight: 500;
+    /* margin-bottom: 0; */
+}
+.host-van-price > span {
+    font-size: 16px;
+    color: #4d4d4d;
+}
+
+
+
+/* -------------- HostVanPhotos Page Styles -------------- */
+.host-van-detail-image {
+    height: 100px;
+    border-radius: 5px;
+}
+
+
+
+/* -------------- Host Income Page Styles -------------- */
+.host-income {
+    color: #161616;
+    padding-bottom: 75px;
+}
+.host-income > p {
+    color: #4d4d4d;
+}
+.host-income > p span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.host-income > h2 {
+    font-size: 38px;
+    color: #161616;
+    font-weight: 900;
+}
+img.graph {
+    width: 100%;
+    max-width: 500px;
+}
+.host-income .info-header > p {
+    color: #4d4d4d;
+}
+.host-income .info-header > p span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.host-income .info-header > h3 {
+    font-weight: 700;
+    font-size: 24px;
+    margin-top: 60px;
+}
+.transactions{
+    padding-bottom: 30px;
+}
+.host-income .transaction {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    margin-bottom: 31px;
+    padding: 20px;
+    border-radius: 6px;
+}
+.host-income .transaction > h3 {
+    font-size: 36px;
+    font-weight: 600;
+    margin: 0;
+}
+.host-income .transaction > p {
+    font-weight: 500;
+    font-size: 20px;
+    color: #4d4d4d;
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (min-width: 576px) {}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+    .host-income .transaction{
+        padding: 35px 29px;
+    }
+}
+/* Large devices (desktops, 992px and up) */
+@media (min-width: 992px) { }
+
+/* X-Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) { }
+
+/* XX-Large devices (larger desktops, 1400px and up) */
+@media (min-width: 1400px) { }
+
+
+/* -------------- Host Reviews Page Styles -------------- */
+.host-reviews {
+    min-height: calc(100vh - 100px - 75px - 98px);
+    padding-bottom: 90px;
+    color: #161616;
+}
+.host-reviews .top-text {
+    display: flex;
+    align-items: center;
+    margin-bottom: 32px;
+}
+.host-reviews .top-text > h2 {
+    font-weight: 700;
+    font-size: 32px;
+    margin: 0;
+    margin-right: 20px;
+}
+.host-reviews .top-text > p {
+    margin: 0;
+    color: #4d4d4d;
+}
+.host-reviews .top-text > p span {
+    text-decoration: underline;
+    font-weight: bold;
+}
+.host-reviews > img {
+    margin-bottom: 36px;
+}
+.host-reviews .review {
+    margin-block: 25px;
+}
+.host-reviews .review .info {
+    display: flex;
+}
+.host-reviews .review .name {
+    color: #161616;
+    margin-right: 10px;
+    font-weight: 600;
+}
+.host-reviews .review .date {
+    color: #8c8c8c;
+}
+.host-reviews hr {
+    background-color: #c7c7c7;
+    height: 1px;
+    border: 0;
+}
+.host-reviews .review-star {
+    color: #ff8c38;
+    margin-right: 5px;
+}
+
+
+
+/* -------------- Not Found Page Styles -------------- */
+.not-found-container {
+    background-color: var(--light-orange);
+    margin-top: 100px;
+    margin-bottom: 75px;
+    padding-inline: 26px;
+    height: calc(100vh - 100px - 75px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+
+.not-found-container .link-button {
+    width: 100%;
+    max-width: 500px;
+    background-color: var(--medium-black);
+    color: var(--white);
+    text-align: center;
+    border-radius: 5px;
+    padding: 1em 0;
+    font-size: 18px;
+    font-weight: 700;
+    text-decoration: none;
+}
